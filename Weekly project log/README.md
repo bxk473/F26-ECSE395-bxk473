@@ -17,3 +17,5 @@ This repositry is a weekly log and the purpose of this repositry is to keep trac
 | Week 11 | MVP completed, validation testing started, weekly check in completed https://github.com/bxk473/F26-ECSE395-bxk473/blob/main/Weekly%20project%20log/Week11.md
 | Week 12 | Validation testing completed, weekly check in completed, data analysis started https://github.com/bxk473/F26-ECSE395-bxk473/blob/main/Weekly%20project%20log/Week12.md
 | Week 13 | Final report almost finished, weekly check in completed, stakeholder feedback received https://github.com/bxk473/F26-ECSE395-bxk473/tree/main/Weekly%20project%20log
+| Week 14 | Thanksgiving Break, no logs
+| Week 15 | Final Presentation completed and presented, equipment returned, final logs completed, CATME survey completed https://github.com/bxk473/F26-ECSE395-bxk473/tree/main/Weekly%20project%20log
